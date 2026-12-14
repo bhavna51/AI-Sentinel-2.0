@@ -1620,7 +1620,7 @@ Improve
 
 # 👩‍💻 Author
 
-**Bhumi Boinwad**
+**Bhavna Datal**
 
 B.Tech — Artificial Intelligence & Data Science
 
